@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dean Casey</title>
-    <meta name="description" content="Dean Casey — MS student in Computer Science at Columbia working on language model interpretability.">
+    <meta name="description" content="Dean Casey — MS student in Computer Science at Columbia, interested in communication and language model interpretability.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -179,7 +179,8 @@
                 <h1>Dean Casey</h1>
                 <p class="role">MS student in Computer Science, Columbia University</p>
                 <nav class="links">
-                    <!-- TODO: add email (e.g. <a href="mailto:...">Email</a>) and CV (<a href="cv.pdf">CV</a>) -->
+                    <!-- TODO: add CV (<a href="cv.pdf">CV</a>) -->
+                    <a href="mailto:dc3349@columbia.edu">Email</a>
                     <a href="https://github.com/Sardean123">GitHub</a>
                     <a href="https://www.linkedin.com/in/dean-casey-b764881b0">LinkedIn</a>
                 </nav>
@@ -187,7 +188,8 @@
         </header>
 
         <section id="about">
-            <p>I'm an MS student in Computer Science at Columbia, writing my thesis with <a href="https://www.cs.columbia.edu/~johnhew/">John Hewitt</a> on activation verbalization methods for language model interpretability. More broadly, I'm interested in communication and studying how information is compressed, transmitted, and distributed between systems with shared mappings, whether those systems are neural networks or people.</p>
+            <p>I'm an MS student in Computer Science at Columbia. I'm broadly interested in <strong>communication</strong>: how information is compressed, transmitted, and interpreted between systems that share a representation space (e.g. natural language). In particular, I want to bridge Shannon information with semantic information, understanding how we can measure the <em>meaning</em> of the information contained within representations.</p>
+            <p>Currently, I study this in the context of language model interpretability. With <a href="https://www.cs.columbia.edu/~johnhew/">John Hewitt</a>, I'm writing my MS thesis on activation verbalization, which covers methods that translate a model's internal activations directly into natural language descriptions. I view these methods as semantic communication channels between a model and an observer, and I aim to balance the interpretability of a representation to an observer with its semantic fidelity to the model's computation.</p>
             <p>Prior to Columbia, I studied economics and data science at the University of Chicago (2024).</p>
         </section>
 
@@ -197,13 +199,13 @@
             <div class="item">
                 <h3>Activation verbalization for language model interpretability</h3>
                 <p class="meta">MS thesis, advised by <a href="https://www.cs.columbia.edu/~johnhew/">John Hewitt</a> &middot; In progress</p>
-                <p>Evaluating and improving methods that attempt to translate language model activations directly into natural language. Primarily working on <a href="https://transformer-circuits.pub/2026/nla/">Natural Language Autoencoders</a>.</p>
+                <p>Evaluating and improving methods that translate language model activations into natural language, primarily <a href="https://transformer-circuits.pub/2026/nla/">Natural Language Autoencoders</a>. Current work focuses on whether these explanations are faithful to the model's computation, and on evaluations grounded in model behavior. Preprint on the way.</p>
             </div>
 
             <div class="item">
                 <h3>Information loss dynamics in iterative VLM&ndash;diffusion loops</h3>
                 <p class="meta">2025&ndash;2026</p>
-                <p>What survives when an image is repeatedly compressed into text and reconstructed? We caption COCO images with a vision-language model (LLaVA), regenerate each image from its caption with Stable Diffusion, and repeat the loop over many iterations, tracking drift in CLIP and sentence-embedding space. Trajectories sometimes fall into semantic attractors, with some (image, caption) pairs converging into stable states. K-means clusters of the embeddings generally tighten from one iteration to the next.</p>
+                <p>We investigate what information survives when an image is repeatedly compressed into text and reconstructed. We caption COCO images with a vision-language model (LLaVA), regenerate each image from its caption with Stable Diffusion, and repeat the loop over many iterations, tracking drift in CLIP and sentence-embedding space. Trajectories sometimes fall into semantic attractors, with some (image, caption) pairs converging into stable states. K-means clusters of the embeddings generally tighten from one iteration to the next.</p>
                 <figure>
                     <img src="images/vlm_loop.png" alt="Diagram of the loop: an image is captioned by a VLM, the caption conditions a diffusion model, and the generated image is fed back to the VLM.">
                     <figcaption>The caption&rarr;image loop. Each generated image is fed back to the VLM for the next iteration.</figcaption>
